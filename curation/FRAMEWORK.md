@@ -57,14 +57,16 @@ Suno title-groups (pick best take per title).
 - A curation state file (this folder) + .m3u playlists per tier that
   survive file moves (paths re-synced when Robert's moves land).
 
-## Scope — RULED (Robert via main, Dec 17, 2026 ~12:18 AM EST)
+## Scope — REVISED (Robert via main, Dec 17, 2026 ~3:17 AM EST)
 
-**"Curate everything — songs, library, and my own tracks."** Full universe:
-787 tracks = 265 songs + 183 studio/library + 339 Suno personal tracks.
-The Resurrecting Beats Suno account stays OUT until its verification
-match completes (separate workstream) — personal-account Suno only.
-Batches are prepared a few at a time and reported to main as ready;
-Robert rules at his pace, never a 787-track dump.
+**"music curation scope - just livesets"** — the 265 songs ONLY.
+Robert's read: the liveset library is "probably already almost perfect";
+the pass is confirmatory. The everything-scope ruled at 12:18 AM the
+same night (787: songs + studio + Suno) was superseded three hours
+later; the studio (183) and Suno personal (339) pools are OUT and
+closed in STATE.md. Active work: ruling batches within the 265, the
+ok\ promotion pass, the YouTube gap pass, and full pipeline treatment
+for anything that lands.
 
 Additional signal (Dec 16 song-ID pass): the Dec 12 night's actual room
 playback is now identified — 27 tracks, dominated by Mad Tribe and
