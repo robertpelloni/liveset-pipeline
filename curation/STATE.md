@@ -1,34 +1,58 @@
-# Curation state (Dec 17, 2026 — scope revised by Robert ~3:17 AM EST)
+# Curation state (Dec 18, 2026 — post-intake)
 
-**Scope: LIVESETS ONLY — the 265 songs.** Robert's words: "just livesets,
-it's probably already almost perfect." The pass is confirmatory, not a
+**Scope: LIVESETS ONLY — now 288 songs** (265 at the Dec 17 scope ruling
++ 23 intakes on Dec 17–18). Robert's words: "just livesets, it's
+probably already almost perfect." The pass is confirmatory, not a
 rebuild.
 
 ## CLOSED by the scope revision
 
-- **Studio/library pool (183 tracks): OUT of curation.** No batches will
-  be built for it. (Was briefly in scope Dec 17 12:18 AM – 3:17 AM.)
-- **Suno personal pool (339 tracks): OUT of curation.** Same closure.
-- Suno Resurrecting Beats: was already out (verification pending) and
-  stays out.
+- **Studio/library pool: OUT of curation.** (The 10 Oddular tracks were
+  intaked Dec 17 as library business under their own ruling, not as
+  curation.)
+- **Suno personal pool (339 tracks): OUT of curation.**
+- Suno Resurrecting Beats: out (verification pending), stays out.
 
-## Active workstreams (livesets, end to end)
+## Executed since the scope ruling
+
+1. **OK\ promotion pass — DONE (Dec 17).** All 21 shortlist songs moved
+   ok\ → Music root, SHA-256 verified 21/21. Tracklists: 12 already
+   tagged; 9 re-harvested → 1 found (Avalon Boom 2022), 8 honest
+   none_found.
+2. **YouTube gap pass — DONE (Dec 17–18), 14/16.** Downloaded + baked
+   (full campaign chain): Astrix Sonoora 2017, Tristan Ozora 2018,
+   GMS & Dickster Boom 2023, Jumpstreet Boom 2022, Mad Tribe High
+   Paradise 2019, Space Tribe Unite 2020 + Rainbow Serpent 2021,
+   Astrix Unite 2020, Avalon Universo Paralello 2022 + Ozora 2015,
+   Talamasca Shankra 2019, Tristan Flor Da Vida 2017 + Ozora 2017,
+   GMS VooV 2025. **Parked**: Talamasca Sonoora 2017 + Mad Tribe
+   Garden 2025 — YouTube SABR-only experiment serves no audio for
+   the account on any route; retry on a later day.
+3. **Ajja pool intake — DONE (Dec 18).** 9 sets tag-only from pink's
+   pool (Amsterdam 2014, Boom 2016 [19.2-min fragment — the pool's
+   only rip], Tokyo 2017, Psy-Fi 2017, Mundo de Oz 2018, Ozora
+   2018/2019/2024, Dimension 2026 from the pool's 320k MP3).
+   Psy-Fi 2018 = verified duplicate, skipped.
+4. **Tracklists for the new songs**: gap 7/14 found (101 tracks),
+   Ajja 3/9 found (80 tracks) — all written + verified into tags.
+   `data/tracklists.jsonl` now holds 288 records.
+5. **IA manifest**: 448 → 481 rows (33 new intakes incl. Oddular),
+   0 rows pointing at missing files. The daily trickle uploads them
+   in turn.
+
+## Active workstreams
 
 1. **Ruling batches** (Robert's ear): 001 GMS root (20), 002 Jumpstreet
    all (12), 003 root cluster (20) — READY. Remaining liveset batches
-   continue within the 265 as structured.
-2. **OK\ promotion pass**: shortlist READY —
-   `ok-promotion-shortlist.md` (21 candidates in 3 tiers, scored on
-   artist depth / keeper presence / chapters / Dec 12 playback).
-   Nothing moves without Robert's word.
-3. **YouTube gap pass**: canonical sets by his deep artists that the
-   library lacks — gap list with sources BEFORE any download;
-   downloads only on Robert's word on the list.
-4. **Full treatment for anything that lands**: tracklist harvest → tag
-   write (backup/verify) → chapters → IA manifest/re-upload sync.
-5. **Pipeline repo**: the whole process formalized as the
-   `liveset-pipeline` repo + submodule (Dec 17 commission).
+   continue within the 288 as structured.
+2. **SABR retry** (2 gap items) on a later day.
+3. **Pipeline repo**: this repo + the workspace submodule.
 
 ## Rulings recorded
 
 (none yet — A fills only with Robert's picks)
+
+## Shelves (Dec 18, 2026)
+
+- Livesets: root 196 / ok 92 (288)
+- Studio: root 48 / ok 145 (193)
