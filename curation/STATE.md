@@ -1,7 +1,7 @@
-# Curation state (Dec 18, 2026 — post-intake)
+# Curation state (Dec 19, 2026 — post-intake)
 
-**Scope: LIVESETS ONLY — now 288 songs** (265 at the Dec 17 scope ruling
-+ 23 intakes on Dec 17–18). Robert's words: "just livesets, it's
+**Scope: LIVESETS ONLY — now 289 songs** (265 at the Dec 17 scope ruling
++ 23 intakes on Dec 17–18, + Galactic Explorers Radio Ozora 2024 on Dec 19). Robert's words: "just livesets, it's
 probably already almost perfect." The pass is confirmatory, not a
 rebuild.
 
@@ -35,8 +35,11 @@ rebuild.
    Psy-Fi 2018 = verified duplicate, skipped.
 4. **Tracklists for the new songs**: gap 7/14 found (101 tracks),
    Ajja 3/9 found (80 tracks) — all written + verified into tags.
-   `data/tracklists.jsonl` now holds 288 records.
-5. **IA manifest**: 448 → 481 rows (33 new intakes incl. Oddular),
+   `data/tracklists.jsonl` now holds 289 records (incl. the Dec 19
+   Galactic Explorers intake, tracklist none_found).
+5. **IA manifest**: 448 → 482 rows (34 new intakes incl. Oddular and
+   the Dec 19 Galactic Explorers set; the Missioner studio mix also
+   moved ok\ → root on Robert's Dec 19 order, manifest path updated),
    0 rows pointing at missing files. The daily trickle uploads them
    in turn.
 
@@ -54,5 +57,5 @@ rebuild.
 
 ## Shelves (Dec 18, 2026)
 
-- Livesets: root 196 / ok 92 (288)
-- Studio: root 48 / ok 145 (193)
+- Livesets: root 197 / ok 92 (289)
+- Studio: root 49 / ok 144 (193)
